@@ -1,4 +1,4 @@
-from django.shortcuts import render, redirect
+from django.shortcuts import get_object_or_404, render, redirect
 from datetime import date, timedelta, datetime
 from .models import MenuItem, BlogPost, Reservation
 
@@ -13,7 +13,7 @@ def blog(request):
     return render(request, 'blog.html', {'posts': posts})
 
 def blog_detail(request, pk):
-    post = BlogPost.objects.get(id=pk)
+    post = get_object_or_404(BlogPost, id=pk)
     return render(request, 'blog-detail.html', {'post': post})
 
 def reservation(request):

@@ -1,5 +1,5 @@
 /* ============================================================
-   AUREVO — Luxury Restaurant CSS
+   KOHANA — Luxury Restaurant CSS
    Fonts: Cormorant Garamond (display) + Jost (body)
    Palette: Deep obsidian · Aged gold · Warm ivory
    ============================================================ */
@@ -12,11 +12,11 @@
   --deep:       #111010;
   --surface:    #161514;
   --raised:     #1E1C1A;
-  --border:     #2A2724;
+  --border:     #625446;
   --border-lt:  #3A3530;
-  --gold:       #B8973D;
-  --gold-lt:    #D4AF6A;
-  --gold-dim:   #7A6228;
+  --gold:       #5c5a06;
+  --gold-lt:    #6c7917;
+  --gold-dim:   #3d7a29;
   --ivory:      #F2EDE4;
   --ivory-dim:  #B8B0A4;
   --ivory-mute: #6E6860;
@@ -204,7 +204,7 @@ header.scrolled {
 .hero-bg {
   position: absolute;
   inset: 0;
-  background: url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1800&q=80') center/cover no-repeat;
+  background: url('https://images.unsplash.com/photo-1535850452425-140ee4a8dbae?q=80&w=2012&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') center/cover no-repeat;
   transform: scale(1.08);
   transition: transform 8s var(--ease-expo);
 }

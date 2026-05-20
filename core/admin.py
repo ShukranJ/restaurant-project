@@ -26,4 +26,4 @@ class ReservationAdmin(admin.ModelAdmin):
 
 
 
-admin.site.site_header = "AUREVO Administration"
+admin.site.site_header = "KOHANA Administration"
